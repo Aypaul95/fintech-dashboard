@@ -4,18 +4,21 @@ const features = [
     title: "Add Context to Every Payment",
     description:
       "Embed metadata that ties every agent transaction to your local template.",
+       bgColor: "bg-red-100",
   },
   {
     icon: "📱",
     title: "Checkout Starts with a Single Scan",
     description:
       "Auto-trigger checkout pages from a single, weightless scan.",
+       bgColor: "bg-blue-100",
   },
   {
     icon: "⚡",
     title: "Track Every Payment and Reconcile in Real Time",
     description:
       "See every payment, who paid, and what auto-matches.",
+       bgColor: "bg-green-100",
   },
 ];
 
@@ -31,7 +34,7 @@ export default function Features() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-xl border bg-white p-6"
+              className= {`rounded-xl border p-6 ${feature.bgColor}`}
             >
               <div className="mb-4 text-2xl">{feature.icon}</div>
 

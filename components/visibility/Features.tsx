@@ -4,18 +4,21 @@ const features = [
     title: "Cashier Wallets with Role-Based controls",
     description:
       "Track who's collecting money- by time shift, branch or device.",
+       bgColor: "bg-red-100",
   },
   {
     icon: "📱",
     title: "Programmable Escrow Logic",
     description:
       "hold funds until they're approved by managers or synced with erp systems..",
+       bgColor: "bg-blue-100",
   },
   {
     icon: "⚡",
     title: "Automated End-of-Day Reconciliation ",
     description:
       "Generates shift based summaries and real-time cashflow logs-no spreadsheets needed.",
+       bgColor: "bg-green-100",
   },
 ];
 
@@ -31,7 +34,7 @@ export default function Features() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-xl border bg-white p-6"
+               className={`rounded-xl border p-6 ${feature.bgColor}`}
             >
               <div className="mb-4 text-2xl">{feature.icon}</div>
 

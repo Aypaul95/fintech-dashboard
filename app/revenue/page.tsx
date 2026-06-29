@@ -6,7 +6,7 @@ import RevenueUseCase from "@/components/revenue/UseCase";
 import RevenueCTA from "@/components/revenue/CTA";
 import RevenueFooter from "@/components/revenue/Footer";
 
-export default function WalletsPage() {
+export default function RevenuePage() {
   return (
     <main className="bg-white text-slate-900">
       <RevenueNavbar />

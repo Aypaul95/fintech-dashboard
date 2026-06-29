@@ -3,13 +3,13 @@ export default function BankUseCase() {
     <section className="px-5 md:px-10 pb-16">
       <div className="max-w-6xl mx-auto rounded-2xl bg-slate-50 p-10">
 
-        <span className="rounded-full bg-blue-600 px-4 py-1 text-xs font-bold text-white">
-          New Here
-        </span>
-
-        <div className="mt-4 text-xs uppercase tracking-wide text-gray-500 font-semibold">
-          Real Life Scenario
+        <div className="py-4 py-1 text-xs font-bold text-black-600">
+          Use Case
         </div>
+
+        <span className="inline-block bg-blue-600 mt-4 text-xs uppercase tracking-wide text-white">
+          Real Life Scenario
+        </span>
 
         {/* MAIN LAYOUT */}
         <div className="mt-8 flex flex-col lg:flex-row gap-12">

@@ -4,18 +4,21 @@ const features = [
     description:
       "Exchange tokens between phones with no SIM, no airtime and no Wi-Fi.",
     icon: "📲",
+     bgColor: "bg-red-100",
   },
   {
     title: "Field Agent Sales Dashboard",
     description:
       "Log sales, issue receipts and sync data when online.",
     icon: "📊",
+     bgColor: "bg-blue-100",
   },
   {
     title: "Smart QR Codes",
     description:
       "Generate QR codes that adjust based on transaction state.",
     icon: "🔳",
+     bgColor: "bg-green-100",
   },
 ];
 
@@ -26,7 +29,7 @@ export default function Features() {
         {features.map((item) => (
           <div
             key={item.title}
-            className="rounded-2xl border bg-white p-8 text-center transition hover:-translate-y-1 hover:shadow-xl"
+            className={`rounded-2xl border p-8 text-center transition hover:-translate-y-1 hover:shadow-xl ${item.bgColor}`}
           >
             <div className="mx-auto mb-5 grid h-14 w-14 place-items-center rounded-xl bg-blue-100 text-2xl">
               {item.icon}

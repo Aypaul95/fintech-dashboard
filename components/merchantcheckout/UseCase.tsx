@@ -8,7 +8,7 @@ export default function MerchantCheckoutUseCase() {
           Use Case
         </div>
 
-        <span className="inline-block rounded-full bg-blue-600 px-4 py-1 text-xs font-bold text-white">
+        <span className="inline-block bg-blue-600 px-4 py-1 text-xs font-bold text-white">
           Real Life Scenario
         </span>
 

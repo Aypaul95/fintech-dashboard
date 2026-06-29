@@ -20,7 +20,7 @@ export default function Features() {
         {features.map((f) => (
           <div
             key={f.title}
-            className="rounded-2xl border bg-white p-6 shadow-sm transition hover:-translate-y-1"
+            className="rounded-2xl border bg-blue-100 p-6 shadow-sm transition hover:-translate-y-1"
           >
             <h3 className="text-sm font-bold">{f.title}</h3>
             <p className="mt-2 text-xs text-gray-600">{f.desc}</p>
